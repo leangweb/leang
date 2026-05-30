@@ -1,0 +1,656 @@
+*{
+    list-style-type: none;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+     margin: 0;
+     padding: 0;
+   
+    
+}
+body{
+     font-family: "Nunito", sans-serif;
+
+}
+
+.search-bar{
+    padding: 10px;
+    display: none;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+   
+  
+    
+}
+
+.logo b,i {
+    font-size: 25px;
+    color: blue;
+    font-family: "Archivo Black", sans-serif;
+}
+.search{
+    padding: 0px;
+    box-shadow: 1px 1px 5px rgb(33, 23, 228);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+}
+.search .search-box{
+    width: 100%;
+    
+    
+}
+.search .icon-search{
+    width: 10%;
+   
+    background-color:azure;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search .icon-search:hover{
+    background-color:#eee ;
+}
+.search .icon-search i,span{
+     font-size: 14px;
+     padding: 5px;
+
+}
+
+
+.search .search-box input{
+    width: 90%;
+    border: none;
+    padding: 5px;
+    outline: none;
+    
+}
+.right-icon a{
+    text-decoration: none;
+}
+.right-icon span{
+    padding: 2px;
+    font-size: 15px;
+    color: black;
+}
+.right-icon a i{
+    font-size: 15px;
+    padding: 5px;
+    transition: 0.5s;
+    color: rgb(77, 107, 215);
+    
+}
+.right-icon a i:hover{
+    transform: translateY(-5px);
+}
+.menu{
+    
+    background-color: rgb(21, 2, 94);
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    border-bottom: 2px solid black;
+}
+.menu .menu-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+   
+}
+
+ .menu .menu-bar ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.menu .menu-bar ul li a{
+    color: white;
+    display: block;
+    padding:20px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.menu ul li a:hover{
+    background-color: rgb(50, 9, 215);
+    border-radius: 10px;
+}
+.menu .menu-bar ul:nth-child(1) li.btn-menu{
+    display: block;
+}
+.menu .menu-bar ul:nth-child(1) li:not(.btn-menu){
+    display: none;
+}
+.menu .menu-bar a i,span{
+    color: white;
+    font-size: 11px;
+    
+}
+#home{
+    height: 100%;
+    width: 100%;
+    padding-top:64px ;
+     background-color:  rgb(21, 2, 94);
+}
+
+#home .home-page{
+    background-color: rgb(21, 2, 94) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#home .home-page .img{
+ width: 100%;
+ height: 50vh;
+ background-color:   rgb(21, 2, 94);
+}
+#home .home-page .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#home .home-page .text{
+ width: 100%;
+ height: 50vh;
+ 
+ background-color:   rgb(21, 2, 94);
+ padding: 50px;
+
+}
+
+#home .home-page .text h1{
+    color: white;
+    font-size: 20px;
+    font-family: "Archivo Black", sans-serif;
+}
+#home .home-page .text p{
+    color: white;
+    font-size: 12px;
+}
+#home .footer{
+    background-color: white;
+}
+#home .footer .box1{
+width: 30%;
+height: 80px;
+font-size: 14px;
+background-color: rgb(240, 240, 240);
+
+
+}
+#home .footer .box1 i{
+    color: rgb(15, 135, 221);
+    font-size: 15px;
+}
+#home .footer .box1 span{
+    font-size: 12px;
+    
+}
+
+
+#home .footer .box1{
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    align-items: center;
+    color: rgb(3, 3, 3);
+}
+#home .footer .box1 span{
+    color: rgb(0, 0, 0);
+}
+#home .footer .box1 i{
+    color: rgb(0, 0, 0);
+}
+#home .footer2{
+    background-color: white;
+}
+#home .footer2 .box-product{
+    padding: 0;
+   
+}
+#home .footer2 .box-product .item-box{
+    width: 100%;
+    height: 200px;
+    
+    position: relative;
+    display: flex;
+    gap: 9px;
+    overflow: hidden;
+    padding:0 4px;
+    align-items: center;
+
+    
+}
+#home .footer2 .box-product .item-box .img{
+    height: 100%;
+    
+}
+#home .footer2 .box-product .item-box .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+#products{
+    width: 100%;
+    height: 100%;
+    padding-top: 64px;
+   
+}
+#products .menu-pro{
+    padding: 5px;
+}
+#products .title{
+  font-family: "Archivo Black", sans-serif;
+  font-size: 25px;
+  color: rgb(3, 3, 118);
+
+
+}
+
+#products .menu-pro .box-pro{
+    width: 100%;
+    height: 350px;
+    box-shadow: 1px 1px 5px black;
+    border-radius: 10px;
+   
+    
+}
+
+#products .menu-pro .box-pro .img-pro{
+width: 100%;
+height: 55%;
+position: relative;
+
+
+}
+#products .menu-pro .box-pro .img-pro .cover{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.242);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+#products .menu-pro .box-pro .img-pro:hover .cover{
+    display: flex;
+}
+#products .menu-pro .box-pro .img-pro img{
+width: 100%;
+height: 100%;
+object-fit: contain;
+
+}
+#products .menu-pro .box-pro .text-pro{
+width: 100%;
+height: 45%;
+padding: 0;
+padding: 8px;
+
+}
+#products .menu-pro .box-pro .text-pro .btn{
+    font-size: 12px;
+    transition: 0.5s;
+    color: white;
+}
+#products .menu-pro .box-pro .text-pro p ,b{
+    font-size:16px;
+    margin: 0;
+}
+#products .menu-pro .box-pro .text-pro .btn:hover{
+    transform: translateY(-5px);
+}
+#accessory{
+   
+    width: 100%;
+    height: 100%;
+   
+    padding-top: 64px;
+}
+#accessory .item-acc{
+    padding: 0;
+}
+#accessory .item-acc .box-acc{
+    width: 98%;
+    height: 400px;
+    box-shadow: 1px 1px 5px black;
+    border-radius: 10px;
+  
+}
+#accessory .item-acc .box-acc .img-acc{
+    height: 65%;
+    
+    
+}
+#accessory .item-acc .box-acc .img-acc img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.5s;
+}
+#accessory .item-acc .box-acc .img-acc img:hover{
+    transform: translateY(-8px);
+}
+#accessory .item-acc .box-acc .text-acc{
+    height: 35%;
+
+    
+}
+#accessory .item-acc .box-acc .text-acc p{
+   margin: 0;
+    
+    
+}
+#accessory .item-acc .box-acc .text-acc b{
+   font-size: 17px;
+    
+    
+}
+#aboutus{
+    width: 100%;
+    height: 100%;
+    height:100vh;
+    padding-top: 64px;
+    background-image: url(./img/con16.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     
+   
+}
+#aboutus h2{
+  font-family: "Archivo Black", sans-serif;
+  color: white;   
+}
+#aboutus .item-img{
+    padding: 0;
+    
+
+}
+#aboutus .item-img .member-box{
+    width: 90%;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px black;
+    transition: 0.5s;
+    height: 340px;
+}
+#aboutus .item-img .member-box:hover{
+    transform: translateY(-10px);
+}
+#aboutus .item-img .member-box .img-member{
+    width: 100%;
+    height: 70%;
+}
+#aboutus .item-img .member-box .img-member img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+#aboutus .item-img .member-box .text2{
+    width: 100%;
+    height: 30%;
+}
+#aboutus .item-img .member-box .text2 h3{
+    font-size: 14px;
+}
+#aboutus .item-img .member-box .text2 p,i{
+    font-size: 11px;
+}
+
+
+
+
+
+
+
+#contact{
+    width: 100%;
+    padding-top:64px ;
+    height: 100vh;
+    height: 100%;
+  
+    /* background-image: url(./img/con11.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+    
+}
+#contact h3{
+   font-family: "Archivo Black", sans-serif;
+   color: black;
+  
+}
+#contact .contact-page{
+    border-radius: 10px;
+    background-color: #eeeeee13;
+    box-shadow: 1px 1px 10px black;
+}
+#contact .contact-page .left-contact{
+    background-color: rgba(224, 255, 255, 0.045);
+    height: 550px;
+    padding: 0;
+    position: relative;
+}
+#contact .contact-page .left-contact .cover-con{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    width: 70%;
+    
+}
+#contact .contact-page .left-contact .cover-con h1{
+      font-family: "Archivo Black", sans-serif;
+      font-size: 20px;
+     
+}
+#contact .contact-page .left-contact .cover-con p{
+    font-size: 12px;
+}
+
+#contact .contact-page .left-contact img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+#contact .contact-page .right-contact{
+    background-color:white;
+    height: 550px;
+    border-radius: 10px;
+   
+}
+#contact .contact-page .right-contact h2{
+     font-family: "Archivo Black", sans-serif;
+    font-size: 16px;
+}
+#contact .contact-page .right-contact p{
+    font-size: 12px;
+}
+#contact .contact-page .right-contact .btn-sgin{
+    width: 100%;
+    border: none;
+    background-color: rgb(21, 2, 94);
+    color: white;
+    padding: 6px;
+    border-radius: 10px;
+}
+#contact .contact-page .right-contact input{
+    background-color: rgb(230, 228, 241);
+    padding: 6px;
+}
+#contact .contact-page .right-contact .icon-contact i{
+    font-size: 15px;
+    margin: 20px;
+}
+.footer3{
+    background-color: #e4e8ec;
+    padding:15px ;
+}
+.footer3 .item-footer h3{
+    font-family: "Akt", sans-serif;
+     font-size:30px ;
+}
+.footer3 .item-footer h3,ul li{
+    font-size:12px ;
+} 
+.footer3 .item-footer h3{
+    font-size:19px ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(min-width:576px){
+
+.footer3 .item-footer h3{
+    font-size:30px ;
+} 
+.footer3 .item-footer ul li{
+    font-size:16px ;
+}
+} 
+@media(min-width:768px){
+    #home .home-page .text h1{
+    color: white;
+    font-size: 28px;
+}
+#home .home-page .text p{
+    color: white;
+    font-size: 15px;
+}
+ .container-fluid{
+    display: block;
+}
+    
+.logo b,i{
+    font-size: 20px;
+    
+}
+.menu .menu-bar ul:nth-child(2) {
+    display: flex;
+}
+.menu .menu-bar ul:nth-child(1) li.btn-menu{
+    display: none;
+}
+.menu .menu-bar ul:nth-child(1) li:not(.btn-menu){
+    display: block;
+}
+
+.menu .menu-bar a i,span{
+    color: white;
+    font-size: 15px;
+    
+}
+
+
+
+}
+@media(min-width:992px){
+    #home .home-page .text h1{
+    color: white;
+    font-size: 40px;
+}
+#home .home-page .text p{
+    color: white;
+    font-size: 18px;
+}
+.header span,i{
+    font-size: 23px;
+  
+}
+.right-icon span{
+    padding: 5px;
+    font-size: 15px;
+    
+}
+.right-icon a i{
+    font-size: 16px;
+    padding: 10px;
+    
+    
+}
+
+#contact .contact-page .right-contact h2{
+     font-family: "Archivo Black", sans-serif;
+    font-size: 20px;
+}
+#contact .contact-page .right-contact p{
+    font-size: 18px;
+}
+    
+
+
+
+
+
+#contact .contact-page .left-contact .cover-con h1{
+      font-family: "Archivo Black", sans-serif;
+      font-size: 30px;
+     
+}
+#contact .contact-page .left-contact .cover-con p{
+    font-size: 19px;
+}
+} 
+@media(min-width:1200px){
+.logo span,i{
+    font-size: 25px;
+   
+}
+#home .footer2 .box-product .item-box .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#aboutus .item-img .member-box .text2 p,i{
+    font-size: 17px;
+}
+#aboutus .item-img .member-box{
+    height: 400px;
+}
+
+}
+ @media(min-width:1400px){
+
+#home .home-page .img{
+ width: 100%;
+ height: 50vh;
+ background-color:  rgb(21, 2, 94);
+}
+
+#home .home-page .img img{
+    width: 80%;
+    height: 100%;
+    object-fit: cover;
+}
+}
